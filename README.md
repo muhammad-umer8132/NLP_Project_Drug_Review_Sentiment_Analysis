@@ -231,3 +231,5 @@ Both chunk processing and feature merging are implemented for large datasets.
 
 * Launch Gradio App
 * python gradio_app.py
+
+**LinkedIn Profile:** https://www.linkedin.com/in/muhammad-umer-154605173/
